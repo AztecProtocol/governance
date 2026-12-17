@@ -4,7 +4,7 @@
 
 | `azip` | `title` | `description` | `author` | `discussions-to` | `status` | `category` | `created` | `requires` |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 32 | Staking rewards for locked tokens | Set sequencer checkpoint rewards to zero for positions staked through insider lockup contracts. | Zac Williamson (@zac-williamson) | https://github.com/AztecProtocol/governance/discussions/76 | Draft | Economics | 2026-10-01 | AZIP-31 |
+| 32 | Staking rewards for locked tokens | Set sequencer checkpoint rewards to zero for positions staked through insider lockup contracts. | Zac Williamson (@zac-williamson) | https://github.com/AztecProtocol/governance/discussions/76 | Approved | Economics | 2026-10-01 | AZIP-31 |
 
 ## Abstract
 
